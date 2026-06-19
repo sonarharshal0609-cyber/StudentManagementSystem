@@ -1,0 +1,15 @@
+bin/
+obj/
+*.user
+*.suo
+
+.vs/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+
+[Dd]ebug/
+[Rr]elease/
+
+appsettings.Production.json
+*.pfx
